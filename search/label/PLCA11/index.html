@@ -234,7 +234,18 @@
 .se-filtro-fundos label{display:flex;flex-direction:column;gap:6px;flex:1 1 180px;font-size:.85rem;font-weight:700;color:#0F172A}
 .se-filtro-fundos input,.se-filtro-fundos select{padding:11px 12px;border-radius:10px;border:1px solid #CBD5E1;background:#fff;color:#0F172A;font-size:1rem;min-width:0;width:100%}
 .se-filtro-fundos button{padding:11px 18px;border-radius:10px;border:1px solid #CBD5E1;background:#fff;color:#0F172A;font-weight:700;cursor:pointer}
-.se-f-info{color:#475569;font-size:.9rem;margin:0 0 .6em}.se-bloco-fundos[hidden],.se-fundos li[hidden]{display:none}
+.se-f-info{color:#475569;font-size:.9rem;margin:0 0 .6em}.se-f-dica{color:#475569;font-size:.9rem;margin:-.2em 0 .8em}
+.se-cats{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:12px;margin:0 0 1.6em}
+.se-cat{display:flex;flex-direction:column;align-items:flex-start;gap:6px;padding:14px;border:1px solid #DCE3EC;border-radius:12px;background:#fff;color:#0F172A;text-align:left;cursor:pointer;font:inherit}
+.se-cat:hover,.se-cat:focus-visible{border-color:var(--gold);outline:none}.se-cat[aria-pressed='true']{border-color:var(--gold);box-shadow:0 0 0 2px var(--gold);background:#FFFBEF}
+.se-cat-ico{display:inline-flex;width:42px;height:42px;align-items:center;justify-content:center;border-radius:50%;background:#071A35;color:var(--gold)}
+.se-cat-n{font-size:1.6rem;font-weight:800;line-height:1;font-variant-numeric:tabular-nums}.se-cat-nome{font-size:.88rem;line-height:1.3;color:#334155}
+.se-cat-zero{opacity:.45}
+.se-tab-fundos-caixa{overflow-x:auto}.se-tab-fundos{width:100%;border-collapse:collapse;font-size:.93rem}
+.se-tab-fundos th{text-align:left;background:#071A35;color:#fff;padding:10px 12px;white-space:nowrap}
+.se-tab-fundos td{padding:9px 12px;border-bottom:1px solid #E2E8F0;vertical-align:top}.se-tab-fundos td:first-child a{font-weight:800}
+.se-tab-fundos td:nth-child(2),.se-tab-fundos td:nth-child(3){white-space:nowrap}.se-tab-fundos td:last-child{color:#475569;font-size:.86rem;min-width:240px}
+.se-tab-fundos tbody tr:nth-child(even){background:#F8FAFC}.se-tab-fundos tr[hidden]{display:none}
 .se-fundos{columns:2 260px;column-gap:28px;padding:0;list-style:none}.se-fundos li{break-inside:avoid;margin:0 0 10px}.se-fundos a{font-weight:700}.se-fundos small{display:block;color:#64748B}
 .se-abertura{padding-bottom:0}.se-titulo-home{margin:0 0 8px;font-size:clamp(1.5rem,3.4vw,2.2rem);line-height:1.2}.se-abertura .se-sub{margin:0}
 </style>
