@@ -22,7 +22,7 @@ Os artigos de relatório gerencial resumem o documento oficial do fundo publicad
 
 ## Fundos
 
-- [Fundos analisados: FIIs e FIAGROs](https://www.analisandofiis.com.br/fundos/): índice dos 351 fundos com relatório analisado; cada fundo tem uma página permanente em https://www.analisandofiis.com.br/fundos/<ticker em minúsculas>/ (exemplo: /fundos/aagr11/), com os números mais recentes, o histórico de rendimentos de 12 meses e todas as análises do fundo
+- [Fundos analisados: FIIs e FIAGROs](https://www.analisandofiis.com.br/fundos/): índice dos 337 fundos com relatório analisado; cada fundo tem uma página permanente em https://www.analisandofiis.com.br/fundos/<ticker em minúsculas>/ (exemplo: /fundos/aazq11/), com os números mais recentes, o histórico de rendimentos de 12 meses e todas as análises do fundo
 
 ## Análises completas de fundos
 
