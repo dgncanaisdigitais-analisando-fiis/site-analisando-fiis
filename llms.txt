@@ -20,6 +20,10 @@ Os artigos de relatório gerencial resumem o documento oficial do fundo publicad
 - [Como classificar FIIs e FIAGROs? Conheça a metodologia do Analisando FIIs](https://www.analisandofiis.com.br/2026/08/como-classificar-fiis-e-fiagros.html): classificação analítica do canal (tipo, classificação estrutural e subtipo); não substitui classificações legais ou regulatórias
 - [Como analisar indicadores de FIIs e FIAGROs por tipo, classificação e subtipo](https://www.analisandofiis.com.br/2026/08/indicadores-fiis-fiagros-tipo-classificacao-subtipo.html): indicadores para analisar cada tipo, classificação e subtipo de fundo
 
+## Fundos
+
+- [Fundos analisados: FIIs e FIAGROs](https://www.analisandofiis.com.br/fundos/): índice dos 351 fundos com relatório analisado; cada fundo tem uma página permanente em https://www.analisandofiis.com.br/fundos/<ticker em minúsculas>/ (exemplo: /fundos/aagr11/), com os números mais recentes, o histórico de rendimentos de 12 meses e todas as análises do fundo
+
 ## Análises completas de fundos
 
 - [XPML11: análise completa do fundo de shopping, rendimentos e riscos](https://www.analisandofiis.com.br/2026/09/xpml11-analise-completa-relatorio-2026-09.html)
