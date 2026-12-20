@@ -2,7 +2,7 @@
 
 > Projeto educacional independente, em português do Brasil, sobre fundos de investimento imobiliário (FIIs) e FIAGROs: leitura dos relatórios gerenciais publicados na FNET, indicadores, classificação e riscos. Conteúdo educacional; não é recomendação de compra, venda ou manutenção de nenhum ativo.
 
-Os artigos de relatório gerencial resumem o documento oficial do fundo publicado na FNET (B3) e citam a fonte e a data; as contas feitas pelo canal são reproduzíveis a partir dos números do documento. A classificação dos fundos segue a hierarquia tipo, classificação estrutural e subtipo, explicada na página de Metodologia. Cada artigo de relatório tem um vídeo correspondente no canal Analisando FIIs no YouTube. O site é atualizado todos os dias; publicação mais recente: 19/12/2026.
+Os artigos de relatório gerencial resumem o documento oficial do fundo publicado na FNET (B3) e citam a fonte e a data; as contas feitas pelo canal são reproduzíveis a partir dos números do documento. A classificação dos fundos segue a hierarquia tipo, classificação estrutural e subtipo, explicada na página de Metodologia. Cada artigo de relatório tem um vídeo correspondente no canal Analisando FIIs no YouTube. O site é atualizado todos os dias; publicação mais recente: 20/12/2026.
 
 ## Comece por aqui
 
@@ -45,6 +45,10 @@ Os artigos de relatório gerencial resumem o documento oficial do fundo publicad
 
 ## Relatórios gerenciais recentes
 
+- [CXCE11: R$ 0,50 por cota, vacância de 0% e contrato da CEDAE até 2031 | Relatório de novembro/2026](https://www.analisandofiis.com.br/2026/12/cxce11-r-050-por-cota-vacancia-de-0-e.html)
+- [GRWA11: R$ 0,10 por cota, 16,66% em caixa e carteira a CDI + 3,37% | Relatório de novembro/2026](https://www.analisandofiis.com.br/2026/12/grwa11-r-010-por-cota-1666-em-caixa-e.html)
+- [HFOF11: R$ 0,06 por cota, recompra de 950.000 cotas e desconto de 19,5% | Relatório de novembro/2026](https://www.analisandofiis.com.br/2026/12/hfof11-r-006-por-cota-recompra-de.html)
+- [KNRE11: fundo em desinvestimento, prazo até maio de 2027 e grupamento de 2.000 por 1 | Relatório de novembro/2026](https://www.analisandofiis.com.br/2026/12/knre11-fundo-em-desinvestimento-prazo.html)
 - [PLCA11: R$ 1,05 por cota, reserva de R$ 1,01 e 87% do patrimônio em crédito | Relatório de novembro/2026](https://www.analisandofiis.com.br/2026/12/plca11-r-105-por-cota-reserva-de-r-101.html)
 - [BCIA11: R$ 0,86 por cota acima do resultado e duplo desconto de 27,1% | Relatório de novembro/2026](https://www.analisandofiis.com.br/2026/12/bcia11-r-086-por-cota-acima-do.html)
 - [RZAK11: R$ 1,05 por cota, 77% em CRIs e três CRIs em recuperação | Relatório de novembro/2026](https://www.analisandofiis.com.br/2026/12/rzak11-r-105-por-cota-77-em-cris-e-tres.html)
@@ -71,14 +75,10 @@ Os artigos de relatório gerencial resumem o documento oficial do fundo publicad
 - [GGRC11: conclusão da venda de 10 imóveis por R$ 530 milhões | Relatório de novembro/2026](https://www.analisandofiis.com.br/2026/12/ggrc11-conclusao-da-venda-de-10-imoveis.html)
 - [SPXS11: R$ 0,101 por cota e resultado de R$ 2,12 milhões | Relatório de novembro/2026](https://www.analisandofiis.com.br/2026/12/spxs11-r-0101-por-cota-e-resultado-de-r.html)
 - [RCRB11: rendimento de R$ 1,30 por cota e revisional de 48% | Relatório de novembro/2026](https://www.analisandofiis.com.br/2026/12/rcrb11-rendimento-de-r-130-por-cota-e.html)
-- [CYCR11: R$ 0,11 por cota, 28 CRIs e resultado acima da distribuição | Relatório de novembro/2026](https://www.analisandofiis.com.br/2026/12/cycr11-r-011-por-cota-28-cris-e.html)
-- [RENV11: distribuição de R$ 0,08 por cota e resultado caixa de R$ 0,10 | Relatório de novembro/2026](https://www.analisandofiis.com.br/2026/12/renv11-distribuicao-de-r-008-por-cota-e.html)
-- [RRES11: R$ 0,17 por cota e obra do Inspire Esperança com 48% | Relatório de novembro/2026](https://www.analisandofiis.com.br/2026/12/rres11-r-017-por-cota-e-obra-do-inspire.html)
-- [SAPI11: R$ 0,10 por cota, resultado de R$ 3,20 milhões e 23 CRIs | Relatório de novembro/2026](https://www.analisandofiis.com.br/2026/12/sapi11-r-010-por-cota-resultado-de-r.html)
 
 ## Optional
 
-- [Giro de FIIs e FIAGROs de 19 de dezembro de 2026](https://www.analisandofiis.com.br/2026/12/giro-de-fiis-e-fiagros-de-19-de.html): resumo diário do mercado de FIIs e FIAGROs
+- [Giro de FIIs e FIAGROs de 20 de dezembro de 2026](https://www.analisandofiis.com.br/2026/12/giro-de-fiis-e-fiagros-de-20-de.html): resumo diário do mercado de FIIs e FIAGROs
 - [Aviso legal](https://www.analisandofiis.com.br/p/aviso-legal.html)
 - [Termos de Uso](https://www.analisandofiis.com.br/p/termos-de-uso.html)
 - [Política de privacidade](https://www.analisandofiis.com.br/p/politica-de-privacidade.html)
