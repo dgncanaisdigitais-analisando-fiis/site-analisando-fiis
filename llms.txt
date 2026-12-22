@@ -2,7 +2,7 @@
 
 > Projeto educacional independente, em português do Brasil, sobre fundos de investimento imobiliário (FIIs) e FIAGROs: leitura dos relatórios gerenciais publicados na FNET, indicadores, classificação e riscos. Conteúdo educacional; não é recomendação de compra, venda ou manutenção de nenhum ativo.
 
-Os artigos de relatório gerencial resumem o documento oficial do fundo publicado na FNET (B3) e citam a fonte e a data; as contas feitas pelo canal são reproduzíveis a partir dos números do documento. A classificação dos fundos segue a hierarquia tipo, classificação estrutural e subtipo, explicada na página de Metodologia. Cada artigo de relatório tem um vídeo correspondente no canal Analisando FIIs no YouTube. O site é atualizado todos os dias; publicação mais recente: 21/12/2026.
+Os artigos de relatório gerencial resumem o documento oficial do fundo publicado na FNET (B3) e citam a fonte e a data; as contas feitas pelo canal são reproduzíveis a partir dos números do documento. A classificação dos fundos segue a hierarquia tipo, classificação estrutural e subtipo, explicada na página de Metodologia. Cada artigo de relatório tem um vídeo correspondente no canal Analisando FIIs no YouTube. O site é atualizado todos os dias; publicação mais recente: 22/12/2026.
 
 ## Comece por aqui
 
@@ -45,6 +45,14 @@ Os artigos de relatório gerencial resumem o documento oficial do fundo publicad
 
 ## Relatórios gerenciais recentes
 
+- [INLG11: R$ 0,60 por cota, vacância de 3,8% e inadimplência de 5,8% | Relatório de novembro/2026](https://www.analisandofiis.com.br/2026/12/inlg11-r-060-por-cota-vacancia-de-38-e.html)
+- [PORD11: R$ 0,094 por cota e 18,7% do patrimônio em caixa | Relatório de novembro/2026](https://www.analisandofiis.com.br/2026/12/pord11-r-0094-por-cota-e-187-do.html)
+- [WHGR11: R$ 0,10 por cota em novembro e 69,2% do patrimônio em CRIs | Relatório de novembro/2026](https://www.analisandofiis.com.br/2026/12/whgr11-r-010-por-cota-em-novembro-e-692.html)
+- [RZAG11: R$ 0,125 por cota e ganho contábil de R$ 19,4 milhões | Relatório de novembro/2026](https://www.analisandofiis.com.br/2026/12/rzag11-r-0125-por-cota-e-ganho-contabil.html)
+- [RZTR11: Fazenda Bom Jardim tem ajuste de R$ 49,9 milhões no patrimônio | Relatório de novembro/2026](https://www.analisandofiis.com.br/2026/12/rztr11-fazenda-bom-jardim-tem-ajuste-de.html)
+- [LSAG11: incorporação pelo RZAG11 e taxa de 1,40% para 1,15% | Relatório de novembro/2026](https://www.analisandofiis.com.br/2026/12/lsag11-incorporacao-pelo-rzag11-e-taxa.html)
+- [TRNT11: imóvel reavaliado em 16,4% e sem rendimentos no mês | Relatório de novembro/2026](https://www.analisandofiis.com.br/2026/12/trnt11-imovel-reavaliado-em-164-e-sem.html)
+- [RBFY11: 102 unidades vendidas, sem rendimento em novembro | Relatório de novembro/2026](https://www.analisandofiis.com.br/2026/12/rbfy11-102-unidades-vendidas-sem.html)
 - [HGBL11: resultado de R$ 0,093 por cota e rendimento de R$ 0,072 | Relatório de novembro/2026](https://www.analisandofiis.com.br/2026/12/hgbl11-resultado-de-r-0093-por-cota-e.html)
 - [RINV11: alta de 3,5%, R$ 1,10 por cota e reserva de R$ 1,28 | Relatório de novembro/2026](https://www.analisandofiis.com.br/2026/12/rinv11-alta-de-35-r-110-por-cota-e.html)
 - [RCRI11: resultado de R$ 1,17 por cota e distribuição de R$ 1,10 | Relatório de novembro/2026](https://www.analisandofiis.com.br/2026/12/rcri11-resultado-de-r-117-por-cota-e.html)
@@ -67,22 +75,14 @@ Os artigos de relatório gerencial resumem o documento oficial do fundo publicad
 - [PMLL11: R$ 1,00 por cota contra R$ 0,90 de resultado distribuível | Relatório de novembro/2026](https://www.analisandofiis.com.br/2026/12/pmll11-r-100-por-cota-contra-r-090-de.html)
 - [RBRX11: assembleia convocada para cortar custos de 1,30% para 0,925% | Relatório de novembro/2026](https://www.analisandofiis.com.br/2026/12/rbrx11-assembleia-convocada-para-cortar.html)
 - [VGRI11: R$ 0,075 por cota e proposta para vender 4 imóveis | Relatório de outubro/2026](https://www.analisandofiis.com.br/2026/12/vgri11-r-0075-por-cota-e-proposta-para.html)
-- [NCRI11: R$ 0,17 por cota, com R$ 826 mil de ganho no CRI São Carlos | Relatório de novembro/2026](https://www.analisandofiis.com.br/2026/12/ncri11-r-017-por-cota-com-r-826-mil-de.html)
-- [VTOT11: R$ 0,85 por cota, resultado de R$ 0,81 e reserva de R$ 0,27 | Relatório de novembro/2026](https://www.analisandofiis.com.br/2026/12/vtot11-r-085-por-cota-resultado-de-r.html)
-- [PSEC11: R$ 0,60 por cota e consolidação no RBRX11 aprovada | Relatório de novembro/2026](https://www.analisandofiis.com.br/2026/12/psec11-r-060-por-cota-e-consolidacao-no.html)
-- [MFII11: retorno de 57,00% negativos em 2026 e R$ 0,30 por cota | Relatório de novembro/2026](https://www.analisandofiis.com.br/2026/12/mfii11-retorno-de-5700-negativos-em.html)
-- [RBIC11 (ex-JPPA11): R$ 1,20 por cota, acima do resultado de R$ 0,79 | Relatório de outubro/2026](https://www.analisandofiis.com.br/2026/12/rbic11-ex-jppa11-r-120-por-cota-acima.html)
-- [CXCE11: R$ 0,50 por cota, vacância de 0% e contrato da CEDAE até 2031 | Relatório de novembro/2026](https://www.analisandofiis.com.br/2026/12/cxce11-r-050-por-cota-vacancia-de-0-e.html)
-- [GRWA11: R$ 0,10 por cota, 16,66% em caixa e carteira a CDI + 3,37% | Relatório de novembro/2026](https://www.analisandofiis.com.br/2026/12/grwa11-r-010-por-cota-1666-em-caixa-e.html)
-- [HFOF11: R$ 0,06 por cota, recompra de 950.000 cotas e desconto de 19,5% | Relatório de novembro/2026](https://www.analisandofiis.com.br/2026/12/hfof11-r-006-por-cota-recompra-de.html)
 
 ## Optional
 
-- [Giro de FIIs e FIAGROs de 21 de dezembro de 2026](https://www.analisandofiis.com.br/2026/12/giro-de-fiis-e-fiagros-de-21-de.html): resumo diário do mercado de FIIs e FIAGROs
+- [Giro de FIIs e FIAGROs de 22 de dezembro de 2026](https://www.analisandofiis.com.br/2026/12/giro-de-fiis-e-fiagros-de-22-de.html): resumo diário do mercado de FIIs e FIAGROs
 - [Aviso legal](https://www.analisandofiis.com.br/p/aviso-legal.html)
 - [Termos de Uso](https://www.analisandofiis.com.br/p/termos-de-uso.html)
 - [Política de privacidade](https://www.analisandofiis.com.br/p/politica-de-privacidade.html)
 - [Contato](https://www.analisandofiis.com.br/p/contato.html)
 - [Mapa do site](https://www.analisandofiis.com.br/sitemap.xml): todas as publicações
 - [Feed Atom](https://www.analisandofiis.com.br/feed.xml): as 50 publicações mais recentes
-- [Canal Analisando FIIs no YouTube](https://www.youtube.com/channel/UCJrNLh4EXrJQlBEfE4HG2UA): vídeos de cada relatório gerencial
+- [Canal Analisando FIIs no YouTube](https://www.youtube.com/channel/UCJrNLh4EXrJQlBEfE4HG2UA?sub_confirmation=1): vídeos de cada relatório gerencial
