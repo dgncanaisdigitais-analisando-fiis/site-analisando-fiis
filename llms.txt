@@ -2,7 +2,7 @@
 
 > Projeto educacional independente, em português do Brasil, sobre fundos de investimento imobiliário (FIIs) e FIAGROs: leitura dos relatórios gerenciais publicados na FNET, indicadores, classificação e riscos. Conteúdo educacional; não é recomendação de compra, venda ou manutenção de nenhum ativo.
 
-Os artigos de relatório gerencial resumem o documento oficial do fundo publicado na FNET (B3) e citam a fonte e a data; as contas feitas pelo canal são reproduzíveis a partir dos números do documento. A classificação dos fundos segue a hierarquia tipo, classificação estrutural e subtipo, explicada na página de Metodologia. Cada artigo de relatório tem um vídeo correspondente no canal Analisando FIIs no YouTube. O site é atualizado todos os dias; publicação mais recente: 22/12/2026.
+Os artigos de relatório gerencial resumem o documento oficial do fundo publicado na FNET (B3) e citam a fonte e a data; as contas feitas pelo canal são reproduzíveis a partir dos números do documento. A classificação dos fundos segue a hierarquia tipo, classificação estrutural e subtipo, explicada na página de Metodologia. Cada artigo de relatório tem um vídeo correspondente no canal Analisando FIIs no YouTube. O site é atualizado todos os dias; publicação mais recente: 23/12/2026.
 
 ## Comece por aqui
 
@@ -45,6 +45,22 @@ Os artigos de relatório gerencial resumem o documento oficial do fundo publicad
 
 ## Relatórios gerenciais recentes
 
+- [BBGO11 mantém R$ 0,80 por cota e 33,64% em compromissadas | Relatório de novembro/2026](https://www.analisandofiis.com.br/2026/12/bbgo11-mantem-r-080-por-cota-e-3364-em.html)
+- [TRBL11: venda de R$ 526,7 milhões e compra de R$ 456,5 milhões | Relatório de novembro/2026](https://www.analisandofiis.com.br/2026/12/trbl11-venda-de-r-5267-milhoes-e-compra.html)
+- [VRTM11: distribuição cai a R$ 0,08 por cota e reserva fica em R$ 0,025 | Relatório de novembro/2026](https://www.analisandofiis.com.br/2026/12/vrtm11-distribuicao-cai-r-008-por-cota.html)
+- [VRTA11: resultado de R$ 1,10 por cota e R$ 48,3 milhões em novos CRIs | Relatório de novembro/2026](https://www.analisandofiis.com.br/2026/12/vrta11-resultado-de-r-110-por-cota-e-r.html)
+- [FIIP11: resultado caixa cai a R$ 1,17 milhão e paga R$ 1,44 por cota | Relatório de novembro/2026](https://www.analisandofiis.com.br/2026/12/fiip11-resultado-caixa-cai-r-117-milhao.html)
+- [CXAG11: R$ 0,75 por cota e fim do formador de mercado | Relatório de novembro/2026](https://www.analisandofiis.com.br/2026/12/cxag11-r-075-por-cota-e-fim-do-formador.html)
+- [ALZC11: R$ 0,095 por cota e recompra de cotas com 27% de deságio | Relatório de novembro/2026](https://www.analisandofiis.com.br/2026/12/alzc11-r-0095-por-cota-e-recompra-de.html)
+- [DAYM11: rendimento de R$ 0,037 por cota e vacância de 8,9% | Relatório de novembro/2026](https://www.analisandofiis.com.br/2026/12/daym11-rendimento-de-r-0037-por-cota-e.html)
+- [DEVA11: 63,4% dos CRIs em carência de juros e rendimento de R$ 0,26 | Relatório de outubro/2026](https://www.analisandofiis.com.br/2026/12/deva11-634-dos-cris-em-carencia-de.html)
+- [VGIA11: R$ 0,13 por cota e plano da Belagrícola homologado | Relatório de novembro/2026](https://www.analisandofiis.com.br/2026/12/vgia11-r-013-por-cota-e-plano-da.html)
+- [JSRE11: R$ 0,50 por cota e renovações com aluguel até 76% maior | Relatório de novembro/2026](https://www.analisandofiis.com.br/2026/12/jsre11-r-050-por-cota-e-renovacoes-com.html)
+- [RBRD11: R$ 0,58 por cota, 84% de ocupação e imóvel de Natal vago | Relatório de novembro/2026](https://www.analisandofiis.com.br/2026/12/rbrd11-r-058-por-cota-84-de-ocupacao-e.html)
+- [MANA11: R$ 0,11 por cota e correção monetária de R$ 1,23 milhão | Relatório de novembro/2026](https://www.analisandofiis.com.br/2026/12/mana11-r-011-por-cota-e-correcao.html)
+- [BRCO11: R$ 0,91 supera o lucro caixa e reparos somam R$ 2,6 milhões | Relatório de novembro/2026](https://www.analisandofiis.com.br/2026/12/brco11-r-091-supera-o-lucro-caixa-e.html)
+- [JSAF11: retorno de mercado de 1,62% no mês, acima do IFIX | Relatório de novembro/2026](https://www.analisandofiis.com.br/2026/12/jsaf11-retorno-de-mercado-de-162-no-mes.html)
+- [BROF11: R$ 1,05 por cota e venda do Passeio Corporate aprovada | Relatório de novembro/2026](https://www.analisandofiis.com.br/2026/12/brof11-r-105-por-cota-e-venda-do.html)
 - [INLG11: R$ 0,60 por cota, vacância de 3,8% e inadimplência de 5,8% | Relatório de novembro/2026](https://www.analisandofiis.com.br/2026/12/inlg11-r-060-por-cota-vacancia-de-38-e.html)
 - [PORD11: R$ 0,094 por cota e 18,7% do patrimônio em caixa | Relatório de novembro/2026](https://www.analisandofiis.com.br/2026/12/pord11-r-0094-por-cota-e-187-do.html)
 - [WHGR11: R$ 0,10 por cota em novembro e 69,2% do patrimônio em CRIs | Relatório de novembro/2026](https://www.analisandofiis.com.br/2026/12/whgr11-r-010-por-cota-em-novembro-e-692.html)
@@ -59,26 +75,10 @@ Os artigos de relatório gerencial resumem o documento oficial do fundo publicad
 - [ALZR11: rendimento de R$ 0,085, venda da FEMSA e compra de escola | Relatório de novembro/2026](https://www.analisandofiis.com.br/2026/12/alzr11-rendimento-de-r-0085-venda-da.html)
 - [PVBI11: vacância de 19,6% e rendimento de R$ 0,37 por cota | Relatório de novembro/2026](https://www.analisandofiis.com.br/2026/12/pvbi11-vacancia-de-196-e-rendimento-de.html)
 - [FTCA11: R$ 0,08 por cota com reservas e três ativos inadimplentes | Relatório de novembro/2026](https://www.analisandofiis.com.br/2026/12/ftca11-r-008-por-cota-com-reservas-e.html)
-- [PLAG11: R$ 0,68 por cota contra R$ 0,31 de resultado distribuível | Relatório de novembro/2026](https://www.analisandofiis.com.br/2026/12/plag11-r-068-por-cota-contra-r-031-de.html)
-- [FIGS11: rendimento de R$ 0,48 por cota e vacância de 7,3% | Relatório de novembro/2026](https://www.analisandofiis.com.br/2026/12/figs11-rendimento-de-r-048-por-cota-e.html)
-- [WPLZ11: R$ 0,37 por cota e resultado operacional 53,6% maior | Relatório de novembro/2026](https://www.analisandofiis.com.br/2026/12/wplz11-r-037-por-cota-e-resultado.html)
-- [DAMA11: sem rendimentos desde julho e prejuízo de R$ 1,02 milhão | Relatório de novembro/2026](https://www.analisandofiis.com.br/2026/12/dama11-sem-rendimentos-desde-julho-e.html)
-- [FVPQ11: rendimento de R$ 0,25 por cota e NOI do shopping cai 58,2% | Relatório de novembro/2026](https://www.analisandofiis.com.br/2026/12/fvpq11-rendimento-de-r-025-por-cota-e.html)
-- [FLRP11: R$ 0,150 por cota, resultado de R$ 0,107 e vacância de 6,6% | Relatório de novembro/2026](https://www.analisandofiis.com.br/2026/12/flrp11-r-0150-por-cota-resultado-de-r.html)
-- [TOPP11: R$ 0,45 por cota e consolidação de 6 fundos em estudo | Relatório de novembro/2026](https://www.analisandofiis.com.br/2026/12/topp11-r-045-por-cota-e-consolidacao-de.html)
-- [RBRP11: venda de edifício rende R$ 3,40 por cota e vacância de 20,5% | Relatório de novembro/2026](https://www.analisandofiis.com.br/2026/12/rbrp11-venda-de-edificio-rende-r-340.html)
-- [HGBS11: R$ 0,170 por cota e 45,3% do Shopping Sinop | Relatório de novembro/2026](https://www.analisandofiis.com.br/2026/12/hgbs11-r-0170-por-cota-e-453-do.html)
-- [PRSV11: 19 empresas na concorrência para comprar o prédio vago | Relatório de novembro/2026](https://www.analisandofiis.com.br/2026/12/prsv11-19-empresas-na-concorrencia-para.html)
-- [APTO11: CRI pré-pago gera R$ 871 mil e rendimento é de R$ 0,135 | Relatório de novembro/2026](https://www.analisandofiis.com.br/2026/12/apto11-cri-pre-pago-gera-r-871-mil-e.html)
-- [GARE11: vende R$ 791,7 milhões ao Riza e negocia lojas do GPA | Relatório de novembro/2026](https://www.analisandofiis.com.br/2026/12/gare11-vende-r-7917-milhoes-ao-riza-e.html)
-- [HOFC11: resultado de R$ 0,93 por cota, mas sem rendimento | Relatório de novembro/2026](https://www.analisandofiis.com.br/2026/12/hofc11-resultado-de-r-093-por-cota-mas.html)
-- [PMLL11: R$ 1,00 por cota contra R$ 0,90 de resultado distribuível | Relatório de novembro/2026](https://www.analisandofiis.com.br/2026/12/pmll11-r-100-por-cota-contra-r-090-de.html)
-- [RBRX11: assembleia convocada para cortar custos de 1,30% para 0,925% | Relatório de novembro/2026](https://www.analisandofiis.com.br/2026/12/rbrx11-assembleia-convocada-para-cortar.html)
-- [VGRI11: R$ 0,075 por cota e proposta para vender 4 imóveis | Relatório de outubro/2026](https://www.analisandofiis.com.br/2026/12/vgri11-r-0075-por-cota-e-proposta-para.html)
 
 ## Optional
 
-- [Giro de FIIs e FIAGROs de 22 de dezembro de 2026](https://www.analisandofiis.com.br/2026/12/giro-de-fiis-e-fiagros-de-22-de.html): resumo diário do mercado de FIIs e FIAGROs
+- [Giro de FIIs e FIAGROs de 23 de dezembro de 2026](https://www.analisandofiis.com.br/2026/12/giro-de-fiis-e-fiagros-de-23-de.html): resumo diário do mercado de FIIs e FIAGROs
 - [Aviso legal](https://www.analisandofiis.com.br/p/aviso-legal.html)
 - [Termos de Uso](https://www.analisandofiis.com.br/p/termos-de-uso.html)
 - [Política de privacidade](https://www.analisandofiis.com.br/p/politica-de-privacidade.html)
