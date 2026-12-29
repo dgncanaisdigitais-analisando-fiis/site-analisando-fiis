@@ -2,7 +2,7 @@
 
 > Projeto educacional independente, em português do Brasil, sobre fundos de investimento imobiliário (FIIs) e FIAGROs: leitura dos relatórios gerenciais publicados na FNET, indicadores, classificação e riscos. Conteúdo educacional; não é recomendação de compra, venda ou manutenção de nenhum ativo.
 
-Os artigos de relatório gerencial resumem o documento oficial do fundo publicado na FNET (B3) e citam a fonte e a data; as contas feitas pelo canal são reproduzíveis a partir dos números do documento. A classificação dos fundos segue a hierarquia tipo, classificação estrutural e subtipo, explicada na página de Metodologia. Cada artigo de relatório tem um vídeo correspondente no canal Analisando FIIs no YouTube. O site é atualizado todos os dias; publicação mais recente: 28/12/2026.
+Os artigos de relatório gerencial resumem o documento oficial do fundo publicado na FNET (B3) e citam a fonte e a data; as contas feitas pelo canal são reproduzíveis a partir dos números do documento. A classificação dos fundos segue a hierarquia tipo, classificação estrutural e subtipo, explicada na página de Metodologia. Cada artigo de relatório tem um vídeo correspondente no canal Analisando FIIs no YouTube. O site é atualizado todos os dias; publicação mais recente: 29/12/2026.
 
 ## Comece por aqui
 
@@ -45,6 +45,17 @@ Os artigos de relatório gerencial resumem o documento oficial do fundo publicad
 
 ## Relatórios gerenciais recentes
 
+- [JASC11: rendimento de R$ 0,73 por cota e ocupação de 99,4% | Relatório de novembro/2026](https://www.analisandofiis.com.br/2026/12/jasc11-rendimento-de-r-073-por-cota-e.html)
+- [RZLC11: R$ 10,48 por cota e 44,38% do patrimônio em um único fundo | Relatório de novembro/2026](https://www.analisandofiis.com.br/2026/12/rzlc11-r-1048-por-cota-e-4438-do.html)
+- [CACR11: sem rendimentos, cota a R$ 9,11 e votação de novo administrador | Relatório de novembro/2026](https://www.analisandofiis.com.br/2026/12/cacr11-sem-rendimentos-cota-r-911-e.html)
+- [BTWR11: bloqueio judicial de R$ 499,6 mil e R$ 0,60 por cota | Relatório de novembro/2026](https://www.analisandofiis.com.br/2026/12/btwr11-bloqueio-judicial-de-r-4996-mil.html)
+- [DPRO11: R$ 0,060 por cota, galpão sem vacância e contrato até 2029 | Relatório de outubro/2026](https://www.analisandofiis.com.br/2026/12/dpro11-r-0060-por-cota-galpao-sem.html)
+- [RBRK11: sem rendimentos, vacância financeira cai para 22,4% | Relatório de novembro/2026](https://www.analisandofiis.com.br/2026/12/rbrk11-sem-rendimentos-vacancia.html)
+- [PQAG11: R$ 0,51 por cota e R$ 1,5 milhão de rendimento de LCI | Relatório de novembro/2026](https://www.analisandofiis.com.br/2026/12/pqag11-r-051-por-cota-e-r-15-milhao-de.html)
+- [ATSA11: resultado operacional do shopping sobe 51% e rendimento é de R$ 0,20 | Relatório de novembro/2026](https://www.analisandofiis.com.br/2026/12/atsa11-resultado-operacional-do.html)
+- [HPDP11: R$ 0,61 por cota e vendas do shopping 5,6% acima | Relatório de novembro/2026](https://www.analisandofiis.com.br/2026/12/hpdp11-r-061-por-cota-e-vendas-do.html)
+- [IMMB11: backlog de R$ 163,5 milhões em sete permutas | Relatório de novembro/2026](https://www.analisandofiis.com.br/2026/12/immb11-backlog-de-r-1635-milhoes-em.html)
+- [TRCO11: saldo devedor de R$ 55,5 milhões e distribuição zero | Relatório de novembro/2026](https://www.analisandofiis.com.br/2026/12/trco11-saldo-devedor-de-r-555-milhoes-e.html)
 - [RBFM11: carteira corrigida põe RBVA11 na liderança, com 9,2% | Relatório de novembro/2026](https://www.analisandofiis.com.br/2026/12/rbfm11-carteira-corrigida-poe-rbva11-na.html)
 - [GSFI11: emissão de R$ 99,1 milhões e dívida em 50,3% do patrimônio | Relatório de outubro/2026](https://www.analisandofiis.com.br/2026/12/gsfi11-emissao-de-r-991-milhoes-e.html)
 - [EGAF11: Agrofito não paga CRA de R$ 14,3 milhões no vencimento | Relatório de novembro/2026](https://www.analisandofiis.com.br/2026/12/egaf11-agrofito-nao-paga-cra-de-r-143.html)
@@ -64,21 +75,10 @@ Os artigos de relatório gerencial resumem o documento oficial do fundo publicad
 - [INHF11: R$ 0,20 por cota com resultado de R$ 0,126 e uso da reserva | Relatório de novembro/2026](https://www.analisandofiis.com.br/2026/12/inhf11-r-020-por-cota-com-resultado-de.html)
 - [CJCT11: proposta por 2 conjuntos, ocupação de 74% e R$ 0,24 por cota | Relatório de novembro/2026](https://www.analisandofiis.com.br/2026/12/cjct11-proposta-por-2-conjuntos.html)
 - [HAAA11: vendeu o Thera por R$ 249,3 milhões e não prevê rendimentos | Relatório de novembro/2026](https://www.analisandofiis.com.br/2026/12/haaa11-vendeu-o-thera-por-r-2493.html)
-- [MCCI11: R$ 1,11 de resultado, R$ 1,00 pago e R$ 0,35 de reserva | Relatório de dezembro/2026](https://www.analisandofiis.com.br/2026/12/mcci11-r-111-de-resultado-r-100-pago-e.html)
-- [RBIR11: sem pagamento no mês, obra do Jurupis concluída e 85,1% vendido | Relatório de novembro/2026](https://www.analisandofiis.com.br/2026/12/rbir11-sem-pagamento-no-mes-obra-do.html)
-- [SNCI11: resultado de R$ 1,48 por cota e reserva sobe a R$ 0,62 | Relatório de novembro/2026](https://www.analisandofiis.com.br/2026/12/snci11-resultado-de-r-148-por-cota-e.html)
-- [JCCJ11: rendimento cai para R$ 1,63 e inadimplência sobe a 5,2% | Relatório de novembro/2026](https://www.analisandofiis.com.br/2026/12/jccj11-rendimento-cai-para-r-163-e.html)
-- [RSPD11: 86,8% vendido e sem pagamento em novembro | Relatório de novembro/2026](https://www.analisandofiis.com.br/2026/12/rspd11-868-vendido-e-sem-pagamento-em.html)
-- [AJFI11: paga R$ 0,057 por cota e gera R$ 0,0487 | Relatório de novembro/2026](https://www.analisandofiis.com.br/2026/12/ajfi11-paga-r-0057-por-cota-e-gera-r.html)
-- [AJFI11 paga R$ 0,062 por cota com resultado de R$ 0,051 | Relatório de outubro/2026](https://www.analisandofiis.com.br/2026/12/ajfi11-paga-r-0062-por-cota-com.html)
-- [IAGR11: prejuízo de R$ 39 mil e posse reconhecida em Três Irmãos | Relatório de novembro/2026](https://www.analisandofiis.com.br/2026/12/iagr11-prejuizo-de-r-39-mil-e-posse.html)
-- [VPPR11: prejuízo acumulado de R$ 105,7 milhões impede rendimento | Relatório de novembro/2026](https://www.analisandofiis.com.br/2026/12/vppr11-prejuizo-acumulado-de-r-1057.html)
-- [VSLH11: resultado contábil negativo de R$ 10,4 milhões no mês | Relatório de outubro/2026](https://www.analisandofiis.com.br/2026/12/vslh11-resultado-contabil-negativo-de-r.html)
-- [RBHY11: R$ 0,88 por cota, reserva zerada e CRI com parcelas em atraso | Relatório de novembro/2026](https://www.analisandofiis.com.br/2026/12/rbhy11-r-088-por-cota-reserva-zerada-e.html)
 
 ## Optional
 
-- [Giro de FIIs e FIAGROs de 28 de dezembro de 2026](https://www.analisandofiis.com.br/2026/12/giro-de-fiis-e-fiagros-de-28-de.html): resumo diário do mercado de FIIs e FIAGROs
+- [Giro de FIIs e FIAGROs de 29 de dezembro de 2026](https://www.analisandofiis.com.br/2026/12/giro-de-fiis-e-fiagros-de-29-de.html): resumo diário do mercado de FIIs e FIAGROs
 - [Aviso legal](https://www.analisandofiis.com.br/p/aviso-legal.html)
 - [Termos de Uso](https://www.analisandofiis.com.br/p/termos-de-uso.html)
 - [Política de privacidade](https://www.analisandofiis.com.br/p/politica-de-privacidade.html)
