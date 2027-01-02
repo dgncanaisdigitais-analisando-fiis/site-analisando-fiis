@@ -2,7 +2,7 @@
 
 > Projeto educacional independente, em português do Brasil, sobre fundos de investimento imobiliário (FIIs) e FIAGROs: leitura dos relatórios gerenciais publicados na FNET, indicadores, classificação e riscos. Conteúdo educacional; não é recomendação de compra, venda ou manutenção de nenhum ativo.
 
-Os artigos de relatório gerencial resumem o documento oficial do fundo publicado na FNET (B3) e citam a fonte e a data; as contas feitas pelo canal são reproduzíveis a partir dos números do documento. A classificação dos fundos segue a hierarquia tipo, classificação estrutural e subtipo, explicada na página de Metodologia. Cada artigo de relatório tem um vídeo correspondente no canal Analisando FIIs no YouTube. O site é atualizado todos os dias; publicação mais recente: 01/01/2027.
+Os artigos de relatório gerencial resumem o documento oficial do fundo publicado na FNET (B3) e citam a fonte e a data; as contas feitas pelo canal são reproduzíveis a partir dos números do documento. A classificação dos fundos segue a hierarquia tipo, classificação estrutural e subtipo, explicada na página de Metodologia. Cada artigo de relatório tem um vídeo correspondente no canal Analisando FIIs no YouTube. O site é atualizado todos os dias; publicação mais recente: 02/01/2027.
 
 ## Comece por aqui
 
@@ -45,6 +45,12 @@ Os artigos de relatório gerencial resumem o documento oficial do fundo publicad
 
 ## Relatórios gerenciais recentes
 
+- [CPLG11: resultado de R$ 1,33 por cota com a venda dos ativos | Relatório de novembro/2026](https://www.analisandofiis.com.br/2027/01/cplg11-resultado-de-r-133-por-cota-com.html)
+- [ARXD11: reserva cai quase à metade para manter R$ 0,09 por cota | Relatório de setembro/2026](https://www.analisandofiis.com.br/2027/01/arxd11-reserva-cai-quase-metade-para.html)
+- [EXES11: CRI pago antes do prazo dá ganho de R$ 571,7 mil | Relatório de novembro/2026](https://www.analisandofiis.com.br/2027/01/exes11-cri-pago-antes-do-prazo-da-ganho.html)
+- [DCRA11: CRA Agrofito fica inadimplente e pesa 8,6% do patrimônio | Relatório de novembro/2026](https://www.analisandofiis.com.br/2027/01/dcra11-cra-agrofito-fica-inadimplente-e.html)
+- [HCST11: Pinheiros chega a 47 studios e fundo segue sem rendimentos | Relatório de novembro/2026](https://www.analisandofiis.com.br/2027/01/hcst11-pinheiros-chega-47-studios-e.html)
+- [LMAI11: rendimento sobe a R$ 0,31 por cota com resultado de R$ 0,29 | Relatório de novembro/2026](https://www.analisandofiis.com.br/2027/01/lmai11-rendimento-sobe-r-031-por-cota.html)
 - [AGRX11: recompra de até 10% das cotas é aprovada e caixa vai a 30,2% | Relatório de novembro/2026](https://www.analisandofiis.com.br/2027/01/agrx11-recompra-de-ate-10-das-cotas-e.html)
 - [GCRA11: rendimento cai para R$ 0,65 e reserva fica em R$ 0,24 | Relatório de novembro/2026](https://www.analisandofiis.com.br/2027/01/gcra11-rendimento-cai-para-r-065-e.html)
 - [MXRF11: R$ 0,095 por cota e três CRIs pagos antes do prazo | Relatório de novembro/2026](https://www.analisandofiis.com.br/2027/01/mxrf11-r-0095-por-cota-e-tres-cris.html)
@@ -69,16 +75,10 @@ Os artigos de relatório gerencial resumem o documento oficial do fundo publicad
 - [CXRI11: resultado de R$ 0,59 por cota e pagamento de R$ 0,65 | Relatório de novembro/2026](https://www.analisandofiis.com.br/2026/12/cxri11-resultado-de-r-059-por-cota-e.html)
 - [CRFF11: troca MCCI11 por KNIP11 e resultado cai para R$ 0,58 por cota | Relatório de novembro/2026](https://www.analisandofiis.com.br/2026/12/crff11-troca-mcci11-por-knip11-e.html)
 - [IBCR11: lucro cai a R$ 0,35 por cota e CRVO e Olimpo são 33,9% do fundo | Relatório de outubro/2026](https://www.analisandofiis.com.br/2026/12/ibcr11-lucro-cai-r-035-por-cota-e-crvo.html)
-- [BIME11: gestora avalia ajustar o preço dos CRIs do devedor TPA | Relatório de novembro/2026](https://www.analisandofiis.com.br/2026/12/bime11-gestora-avalia-ajustar-o-preco.html)
-- [VGIR11: rendimento cai para R$ 0,10 por cota, CDI + 1,30% ao ano | Relatório de novembro/2026](https://www.analisandofiis.com.br/2026/12/vgir11-rendimento-cai-para-r-010-por.html)
-- [AFHI11: resultado de R$ 1,02 por cota e reserva sobe para R$ 0,26 | Relatório de novembro/2026](https://www.analisandofiis.com.br/2026/12/afhi11-resultado-de-r-102-por-cota-e.html)
-- [VGIP11: R$ 0,997 por cota e R$ 0,66 de IPCA ainda acumulado | Relatório de novembro/2026](https://www.analisandofiis.com.br/2026/12/vgip11-r-0997-por-cota-e-r-066-de-ipca.html)
-- [AFHF11: primeiro imóvel, com aluguel de R$ 197,6 mil por mês | Relatório de novembro/2026](https://www.analisandofiis.com.br/2026/12/afhf11-primeiro-imovel-com-aluguel-de-r.html)
-- [AZPL11: distribuição acima do resultado e crédito a CDI + 3,9% | Relatório de novembro/2026](https://www.analisandofiis.com.br/2026/12/azpl11-distribuicao-acima-do-resultado.html)
 
 ## Optional
 
-- [Giro de FIIs e FIAGROs de 1 de janeiro de 2027](https://www.analisandofiis.com.br/2027/01/giro-de-fiis-e-fiagros-de-1-de-janeiro.html): resumo diário do mercado de FIIs e FIAGROs
+- [Giro de FIIs e FIAGROs de 2 de janeiro de 2027](https://www.analisandofiis.com.br/2027/01/giro-de-fiis-e-fiagros-de-2-de-janeiro.html): resumo diário do mercado de FIIs e FIAGROs
 - [Aviso legal](https://www.analisandofiis.com.br/p/aviso-legal.html)
 - [Termos de Uso](https://www.analisandofiis.com.br/p/termos-de-uso.html)
 - [Política de privacidade](https://www.analisandofiis.com.br/p/politica-de-privacidade.html)
